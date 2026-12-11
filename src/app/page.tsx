@@ -17,6 +17,7 @@ import CategoryModal from '@/components/CategoryModal'
 import SettingsModal from '@/components/SettingsModal'
 import ConfirmModal from '@/components/ConfirmModal'
 import Toast from '@/components/Toast'
+import Snowfall from '@/components/Snowfall'
 
 const FOOD_EMOJIS = ['☕','🍵','🥤','🍰','🥐','🍳','🍽️','🧁','🍹','🍴','🍕','🍔','🍟','🌭','🥗','🍩','🍪','🍦','🥪','🌮']
 
@@ -170,6 +171,7 @@ export default function MenuPage() {
 
   return (
     <>
+      <Snowfall />
       {/* HEADER */}
       <header className="header">
         <div className="header-logo">
